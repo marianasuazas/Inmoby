@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "zWZgbp99oqs=",
+  "success": true,
+  "projectFilePath": "C:\\ProgramacionDistribuida\\Inmoby\\Microservices\\Properties\\Properties.Api\\Properties.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\I01927\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.11\\microsoft.aspnetcore.openapi.10.0.11.nupkg.sha512",
+    "C:\\Users\\I01927\\.nuget\\packages\\microsoft.openapi\\2.7.5\\microsoft.openapi.2.7.5.nupkg.sha512"
+  ],
+  "logs": []
+}
